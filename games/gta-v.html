@@ -115,40 +115,62 @@ nav a:hover {
 }
 
 
+
+.hero-buttons {
+    display: flex;
+    gap: 18px;
+    margin-top: 38px;
+    flex-wrap: wrap;
+}
+
 .hero-buttons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 32px;
+
     font-family: Tahoma, sans-serif;
     font-size: 14px;
-    font-weight: 600;
-    padding: 15px 28px;
-    border-radius: 3px;
+    font-weight: 900;
     text-decoration: none;
+
+    clip-path: polygon(
+        10px 0,
+        100% 0,
+        100% calc(100% - 10px),
+        calc(100% - 10px) 100%,
+        0 100%,
+        0 10px
+    );
+
     transition: 0.25s ease;
 }
 
 .main-btn {
-    background: #e63946;
-    color: white;
-    border: 1px solid #e63946;
+    background: #d62839;
+    color: #fff;
+    border: none;
+    box-shadow: 0 5px 20px rgba(214, 40, 57, 0.25);
 }
 
 .main-btn:hover {
-    background: #fff;
-    color: #111;
-    border-color: #fff;
+    background: #ff3348;
+    transform: translateY(-4px);
 }
 
 .second-btn {
-    background: transparent;
-    color: #ddd;
-    border: 1px solid #555;
+    background: #20232a;
+    color: #fff;
+    border: none;
+    outline: 1px solid #555;
+    outline-offset: -1px;
 }
 
 .second-btn:hover {
-    border-color: #e63946;
-    color: #e63946;
+    background: #353942;
+    color: #ff4658;
+    transform: translateY(-4px);
 }
-
-
 
 </style>
 
