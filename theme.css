@@ -152,3 +152,6 @@ a {
 ::-webkit-scrollbar-thumb:hover {
     background: var(--accent-dark);
 }
+body {
+    background: #351c46 !important;
+}
