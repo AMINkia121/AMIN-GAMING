@@ -1,0 +1,154 @@
+
+/* STARFIX - INDUSTRIAL GAMING THEME */
+
+:root {
+    --bg-main: #151a18;
+    --bg-card: #202824;
+    --bg-secondary: #29332d;
+    --accent: #c6f36b;
+    --accent-dark: #91bd3e;
+    --text-main: #f0f2e9;
+    --text-muted: #a7b0a5;
+    --border-color: #3a463d;
+}
+
+/* Global */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--bg-main);
+    color: var(--text-main);
+    font-family: Tahoma, sans-serif;
+}
+
+/* Header */
+
+header {
+    background: #1c231f;
+    border-bottom: 1px solid var(--border-color);
+}
+
+header h1 {
+    color: var(--accent);
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: var(--text-muted);
+    transition: 0.25s;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+/* Section headings */
+
+h2 {
+    color: var(--text-main);
+}
+
+h3 {
+    color: var(--text-main);
+}
+
+/* Game cards */
+
+.game-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--accent);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.game-info {
+    background: var(--bg-card);
+    color: var(--text-main);
+}
+
+.game-info p {
+    color: var(--text-muted);
+    line-height: 1.9;
+}
+
+.game-type {
+    background: var(--accent);
+    color: #172016;
+    font-weight: bold;
+}
+
+/* Buttons */
+
+.details-btn {
+    color: var(--accent);
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.details-btn:hover {
+    color: #ffffff;
+}
+
+/* General buttons */
+
+button {
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+button:hover {
+    filter: brightness(1.15);
+}
+
+/* Links */
+
+a {
+    transition: color 0.25s ease;
+}
+
+/* Game detail page */
+
+.game-hero {
+    color: var(--text-main);
+}
+
+.game-label {
+    color: var(--accent);
+}
+
+/* Selection */
+
+::selection {
+    background: var(--accent);
+    color: #151a18;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+    width: 9px;
+}
+
+::-webkit-scrollbar-track {
+    background: #151a18;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #56634f;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent-dark);
+}
